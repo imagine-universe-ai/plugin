@@ -2,23 +2,23 @@
   "name": "imagine-universe",
   "owner": {
     "name": "Imagine Universe",
-    "url": "https://imagine.imagineuniverse.kz"
+    "url": "https://imagineuniverse.net"
   },
   "description": "Imagine Universe plugins for Claude Code.",
   "plugins": [
     {
       "name": "imagine-universe",
       "source": "./",
-      "description": "The Imagine Universe studio in your agent: frames with your studio's characters, clips from a frame, product ads and vertical series — priced before every run, with confirmation.",
-      "version": "0.1.0",
+      "description": "Production craft for AI agents that make stills and video: casting, blocking, camera, lenses, lighting, editing, sound and lip sync, and vertical-series writing. Works with any image and video tools.",
+      "version": "0.2.0",
       "category": "creative",
       "tags": [
-        "imagine-universe",
-        "image-generation",
-        "video-generation",
-        "characters",
+        "agent-skills",
+        "filmmaking",
+        "cinematography",
         "storyboard",
-        "product-ads"
+        "vertical-video",
+        "screenwriting"
       ]
     }
   ]

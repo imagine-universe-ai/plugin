@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "imagine": {
-      "type": "http",
-      "url": "https://imagine.imagineuniverse.kz/mcp"
-    }
-  }
-}

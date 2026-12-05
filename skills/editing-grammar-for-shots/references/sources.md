@@ -1,6 +1,6 @@
 # Sources: editing-grammar-for-shots
 
-Paraphrased. Licenses: Wikipedia — CC BY-SA 4.0 (no text copied); StudioBinder, No Film School — © their authors, ideas paraphrased.
+All material is paraphrased; no text is copied. Wikipedia articles are CC BY-SA 4.0; StudioBinder and No Film School content is © their authors (ideas paraphrased).
 
 - Wikipedia, 180-degree rule — https://en.wikipedia.org/wiki/180-degree_rule — the line, the reverse cut, and ways to cross it (change the blocking, keep all cameras on one side, camera arc, buffer shot on the line).
 - Wikipedia, Continuity editing — https://en.wikipedia.org/wiki/Continuity_editing — the 180° and 30° rules, eyeline match, match on action.

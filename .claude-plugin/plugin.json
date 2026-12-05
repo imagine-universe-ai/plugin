@@ -1,27 +1,26 @@
 {
   "name": "imagine-universe",
-  "displayName": "Imagine Universe",
-  "version": "0.1.0",
-  "description": "The Imagine Universe studio in your agent: frames with your studio's characters, clips from a frame, product ads and vertical series — priced before every run, with confirmation.",
+  "displayName": "Imagine Universe Craft Skills",
+  "version": "0.2.0",
+  "description": "Production craft for AI agents that make stills and video: casting, blocking, camera, lenses, lighting, editing, sound and lip sync, and vertical-series writing. Works with any image and video tools.",
   "icon": "./.claude-plugin/icon.png",
   "author": {
     "name": "Imagine Universe",
-    "url": "https://imagine.imagineuniverse.kz"
+    "url": "https://imagineuniverse.net"
   },
-  "homepage": "https://imagine.imagineuniverse.kz/mcp",
+  "homepage": "https://github.com/imagine-universe-ai/plugin",
   "repository": "https://github.com/imagine-universe-ai/plugin",
   "license": "MIT",
   "keywords": [
-    "imagine-universe",
+    "agent-skills",
+    "filmmaking",
+    "cinematography",
+    "storyboard",
+    "vertical-video",
+    "screenwriting",
     "image-generation",
     "video-generation",
-    "characters",
-    "storyboard",
-    "product-ads",
-    "mcp",
-    "studio"
+    "imagine-universe"
   ],
-  "documentationUrl": "https://imagine.imagineuniverse.kz/mcp",
-  "privacyPolicyUrl": "https://imagine.imagineuniverse.kz/privacy",
-  "termsOfServiceUrl": "https://imagine.imagineuniverse.kz/terms"
+  "documentationUrl": "https://github.com/imagine-universe-ai/plugin#readme"
 }

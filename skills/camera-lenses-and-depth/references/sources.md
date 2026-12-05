@@ -1,6 +1,6 @@
 # Sources: camera-lenses-and-depth
 
-All material is retold. Wikipedia — CC BY-SA 4.0 (facts retold); vendor documentation and blogs — ideas retold.
+All material is paraphrased; no text is copied. Wikipedia articles are CC BY-SA 4.0 (facts paraphrased); vendor documentation and blogs are used for ideas only.
 
 - Wikipedia, Focal length — https://en.wikipedia.org/wiki/Focal_length — inverse relation of focal length and angle of view, equivalents, crop factor, normal lens ≈ 50 mm / ~53°.
 - Wikipedia, Perspective distortion — https://en.wikipedia.org/wiki/Perspective_distortion — distortion depends on distance; compression.
@@ -11,6 +11,6 @@ All material is retold. Wikipedia — CC BY-SA 4.0 (facts retold); vendor docume
 - LTX, prompting guide — https://docs.ltx.io/open-source-model/usage-guides/prompting-guide — describe movement relative to the subject and the end state of the frame; one light; no "chaos"; do not rely on lettering.
 - Anamorphic lenses (StudioBinder, ASC "Practical Optics", DIYPhotography, RED, MasterClass) — 2× squeeze, divide the focal length by the squeeze for the horizontal angle, vertical bokeh, flares; per DIYPhotography the oval does not come from the aperture, and many "ana-fakes" exist. General references, summarized.
 
-## Not confirmed
+## Caveats
 - Whether a named focal length actually changes geometry: in limited tests with Krea 2 the background compressed at 100–135 mm; there is no data for other models.
 - Official camera command lists for Kling and MiniMax H3 were not available; third-party guides (bracketed commands, at most three chained, one main movement) are not confirmed by official documentation. The skill gives general rules.

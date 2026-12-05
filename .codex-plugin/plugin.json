@@ -1,39 +1,41 @@
 {
   "name": "imagine-universe",
-  "version": "0.1.0",
-  "description": "The Imagine Universe studio in your agent: frames with your studio's characters, clips from a frame, product ads and vertical series — priced before every run, with confirmation.",
+  "version": "0.2.0",
+  "description": "Production craft for AI agents that make stills and video: casting, blocking, camera, lenses, lighting, editing, sound and lip sync, and vertical-series writing. Works with any image and video tools.",
   "author": {
     "name": "Imagine Universe",
-    "url": "https://imagine.imagineuniverse.kz"
+    "url": "https://imagineuniverse.net"
   },
-  "homepage": "https://imagine.imagineuniverse.kz/mcp",
+  "homepage": "https://github.com/imagine-universe-ai/plugin",
   "repository": "https://github.com/imagine-universe-ai/plugin",
   "license": "MIT",
   "keywords": [
-    "imagine-universe",
+    "agent-skills",
+    "filmmaking",
+    "cinematography",
+    "storyboard",
+    "vertical-video",
+    "screenwriting",
     "image-generation",
     "video-generation",
-    "characters",
-    "storyboard",
-    "product-ads",
-    "mcp",
-    "studio"
+    "imagine-universe"
   ],
   "skills": "./skills/",
   "interface": {
-    "displayName": "Imagine Universe",
-    "shortDescription": "Studio frames, clips, ads and series — priced before every run.",
+    "displayName": "Imagine Universe Craft Skills",
+    "shortDescription": "Production craft for agents that make stills and video.",
     "developerName": "Imagine Universe",
     "category": "Creativity",
     "capabilities": [
-      "Read",
-      "Write"
+      "Read"
     ],
-    "websiteURL": "https://imagine.imagineuniverse.kz",
+    "websiteURL": "https://imagineuniverse.net",
+    "logo": "./.claude-plugin/icon.png",
+    "brandColor": "#FF681C",
     "defaultPrompt": [
-      "A vertical 9:16 frame: our studio's heroine hails a taxi in the rain. Tell me the price before you run it.",
-      "Make an ad frame with my product from this photo: a person and an emotion, the product in hand.",
-      "Turn the approved frame into a 5-second clip. Show me the plan and the price first."
+      "Plan the shot list for a 60-second vertical episode: a courier finds a letter addressed to her late mother.",
+      "Light this scene for a tense night conversation in a parked car, and give me the prompt for a 9:16 still.",
+      "Cast the two leads for a workplace romance: age, height, wardrobe and a consistent look for every shot."
     ]
   }
 }

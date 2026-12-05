@@ -1,38 +1,36 @@
 {
   "name": "imagine-universe",
-  "displayName": "Imagine Universe",
-  "version": "0.1.0",
-  "description": "The Imagine Universe studio in your agent: frames with your studio's characters, clips from a frame, product ads and vertical series — priced before every run, with confirmation.",
+  "displayName": "Imagine Universe Craft Skills",
+  "version": "0.2.0",
+  "description": "Production craft for AI agents that make stills and video: casting, blocking, camera, lenses, lighting, editing, sound and lip sync, and vertical-series writing. Works with any image and video tools.",
   "author": {
     "name": "Imagine Universe"
   },
-  "homepage": "https://imagine.imagineuniverse.kz/mcp",
+  "logo": "./.claude-plugin/icon.png",
+  "homepage": "https://github.com/imagine-universe-ai/plugin",
   "repository": "https://github.com/imagine-universe-ai/plugin",
   "license": "MIT",
   "skills": [
     "./skills/camera-lenses-and-depth",
     "./skills/camera-shot-sizes-and-angles",
     "./skills/casting-and-character-dna",
-    "./skills/clip-from-frame",
     "./skills/editing-grammar-for-shots",
     "./skills/lighting-for-drama",
-    "./skills/microdrama-dialogue",
-    "./skills/microdrama-episode-structure",
-    "./skills/microdrama-tropes-and-formats",
-    "./skills/model-limits-and-unit-planning",
-    "./skills/product-ad",
-    "./skills/prompting-krea2-h3-ltx",
     "./skills/sound-and-lipsync-for-drama",
-    "./skills/staging-location-map"
+    "./skills/staging-location-map",
+    "./skills/vertical-series-dialogue",
+    "./skills/vertical-series-episode-structure",
+    "./skills/vertical-series-formats"
   ],
   "keywords": [
-    "imagine-universe",
+    "agent-skills",
+    "filmmaking",
+    "cinematography",
+    "storyboard",
+    "vertical-video",
+    "screenwriting",
     "image-generation",
     "video-generation",
-    "characters",
-    "storyboard",
-    "product-ads",
-    "mcp",
-    "studio"
+    "imagine-universe"
   ]
 }
