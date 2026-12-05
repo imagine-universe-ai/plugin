@@ -1,0 +1,27 @@
+{
+  "name": "imagine-universe",
+  "displayName": "Imagine Universe",
+  "version": "0.1.0",
+  "description": "The Imagine Universe studio in your agent: frames with your studio's characters, clips from a frame, product ads and vertical series — priced before every run, with confirmation.",
+  "author": {
+    "name": "Imagine Universe",
+    "url": "https://imagine.imagineuniverse.kz"
+  },
+  "homepage": "https://imagine.imagineuniverse.kz/mcp",
+  "repository": "https://github.com/imagine-universe-ai/plugin",
+  "license": "MIT",
+  "keywords": [
+    "imagine-universe",
+    "image-generation",
+    "video-generation",
+    "characters",
+    "storyboard",
+    "micro-drama",
+    "product-ads",
+    "mcp",
+    "studio"
+  ],
+  "documentationUrl": "https://imagine.imagineuniverse.kz/mcp",
+  "privacyPolicyUrl": "https://imagine.imagineuniverse.kz/privacy",
+  "termsOfServiceUrl": "https://imagine.imagineuniverse.kz/terms"
+}

@@ -1,0 +1,40 @@
+{
+  "name": "imagine-universe",
+  "version": "0.1.0",
+  "description": "The Imagine Universe studio in your agent: frames with your studio's characters, clips from a frame, product ads and vertical series — priced before every run, with confirmation.",
+  "author": {
+    "name": "Imagine Universe",
+    "url": "https://imagine.imagineuniverse.kz"
+  },
+  "homepage": "https://imagine.imagineuniverse.kz/mcp",
+  "repository": "https://github.com/imagine-universe-ai/plugin",
+  "license": "MIT",
+  "keywords": [
+    "imagine-universe",
+    "image-generation",
+    "video-generation",
+    "characters",
+    "storyboard",
+    "micro-drama",
+    "product-ads",
+    "mcp",
+    "studio"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Imagine Universe",
+    "shortDescription": "Studio frames, clips, ads and series — priced before every run.",
+    "developerName": "Imagine Universe",
+    "category": "Creativity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://imagine.imagineuniverse.kz",
+    "defaultPrompt": [
+      "A vertical 9:16 frame: our studio's heroine hails a taxi in the rain. Tell me the price before you run it.",
+      "Make an ad frame with my product from this photo: a person and an emotion, the product in hand.",
+      "Turn the approved frame into a 5-second clip. Show me the plan and the price first."
+    ]
+  }
+}
