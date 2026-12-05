@@ -1,15 +1,6 @@
 # Sources: model-limits-and-unit-planning
 
-## Our code (read-only, lines as of 2026-12-05)
+- Imagine Universe MCP tool `list_generation_capabilities`: per-model durations, resolutions, frame shapes and prices. It is the authority whenever it differs from the table in `SKILL.md`.
 
-- Internal studio guidelines — not included in this package.
-
-## Guidelines
-- Internal studio guidelines — not included in this package.
-
-## Note on reliability
-- "Setups shorter than 2 s" is a studio rule for ad clips; for drama with lines, where the unit is a 5-15 s clip, it is not yet confirmed to apply. Marked as an open question.
-- The "speech in a take" calculation is our arithmetic from constants, not a claim by the model.
-
-
-Figures checked against the Imagine Universe platform on 2026-12-05.
+## Notes on the figures
+- Speech time per shot is derived from the constants in the table: shot length minus a 0.5 s lead-in and a 0.4 s tail. It is arithmetic, not a figure published by the model vendor.
