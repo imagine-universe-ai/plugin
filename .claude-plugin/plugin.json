@@ -3,6 +3,7 @@
   "displayName": "Imagine Universe",
   "version": "0.1.0",
   "description": "The Imagine Universe studio in your agent: frames with your studio's characters, clips from a frame, product ads and vertical series — priced before every run, with confirmation.",
+  "icon": "./.claude-plugin/icon.png",
   "author": {
     "name": "Imagine Universe",
     "url": "https://imagine.imagineuniverse.kz"
