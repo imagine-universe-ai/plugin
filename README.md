@@ -64,7 +64,7 @@ The same folders can be uploaded as custom skills to Claude.ai or used with the 
 Studio members can connect their agent to the platform:
 
 ```bash
-claude mcp add --transport http imagine https://imagine.imagineuniverse.kz/mcp
+claude mcp add --transport http imagine https://app.imagineuniverse.net/mcp
 ```
 
 Then run `/mcp` and sign in with your Imagine Universe account. Sign-in uses OAuth in the browser; no API key is needed. Your agent works as you, with your role and your studio's plan. Platform-specific skills are provided to member studios separately.
@@ -81,4 +81,4 @@ Please do not report vulnerabilities in public issues. See [SECURITY.md](SECURIT
 
 ## License
 
-[MIT](LICENSE). The license covers the texts in this repository. Sources cited in the skills remain the property of their owners. Use of the Imagine Universe platform is governed by its [terms](https://imagine.imagineuniverse.kz/terms).
+[MIT](LICENSE). The license covers the texts in this repository. Sources cited in the skills remain the property of their owners. Use of the Imagine Universe platform is governed by its [terms](https://app.imagineuniverse.net/terms).

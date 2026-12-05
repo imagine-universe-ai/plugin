@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.1 — 2026-12-06
+
+- Platform links and the member connection now use app.imagineuniverse.net.
+
 ## 0.2.0 — 2026-12-06
 
 - Repositioned as an open library of production-craft skills that works with any image and video tools.
